@@ -1,4 +1,4 @@
-# DashboardMK_1 — Music Development Build
+# DashboardMK_3 — Music Development Build
 
 This is an **independent Android application** branched from the verified Step 4 fuel build. It preserves the original dashboard, GPS, widget editor, Room fuel data and settings code, then adds the next roadmap step: local music playback.
 
