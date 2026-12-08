@@ -1,8 +1,8 @@
-# RoadSync
+# DriveOS
 
 ### Turn your Android smartphone into a smart vehicle dashboard.
 
-RoadSync is a customizable Android-based digital vehicle dashboard designed to bring essential driving information, vehicle monitoring, and entertainment into a single interface.
+DriveOS is a customizable Android-based digital vehicle dashboard designed to bring essential driving information, vehicle monitoring, and entertainment into a single interface.
 
 Combining GPS-based speed tracking, fuel analytics, trip monitoring, interactive dashboard widgets, and local music playback, RoadSync transforms an everyday Android smartphone into a personalized digital instrument cluster.
 
@@ -72,7 +72,7 @@ The dashboard editor supports six music widget types:
 
 ## Application Architecture
 
-RoadSync uses Android's native components to handle dashboard functionality, persistent application data, location tracking, and background audio playback.
+DriveOS uses Android's native components to handle dashboard functionality, persistent application data, location tracking, and background audio playback.
 
 ### Music Playback Flow
 
@@ -221,7 +221,7 @@ Please keep changes focused and include relevant testing details when submitting
 
 ## Contributors
 
-RoadSync is developed collaboratively by contributors working on its Android application, dashboard functionality, and feature development.
+DriveOS is developed collaboratively by contributors working on its Android application, dashboard functionality, and feature development.
 
 - **Ajinkya** – Project creator and maintainer.
 - **Rayan Rahman** – [@xt67](https://github.com/xt67) – Project collaboration and development.
@@ -234,5 +234,5 @@ No license has currently been specified for this repository. Please contact the 
 
 ---
 
-**RoadSync**  
+**DriveOS**  
 *Your dashboard. Your drive. Your experience.*
