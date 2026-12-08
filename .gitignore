@@ -1,0 +1,30 @@
+# Android Studio
+**/.idea/
+*.iml
+
+# Gradle
+**/.gradle/
+**/build/
+
+# Kotlin
+**/.kotlin/
+
+# Local configuration
+**/local.properties
+
+# Build outputs
+*.apk
+*.aab
+captures/
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

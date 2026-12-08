@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.DashboardMK1" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/dash_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <!-- Let the dashboard draw into the punch-hole edge; Compose pads with displayCutout insets. -->
+        <item name="android:windowLayoutInDisplayCutoutMode">shortEdges</item>
+    </style>
+</resources>
